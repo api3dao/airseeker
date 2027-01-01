@@ -1,4 +1,4 @@
-FROM node:24.22.1-alpine
+FROM node:24.24.0-alpine
 ENV name="airseeker"
 LABEL application="airseeker" description="Airseeker container"
 WORKDIR /app
